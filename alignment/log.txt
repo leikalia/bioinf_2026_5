@@ -1,0 +1,29 @@
+RCSB PDB Pairwise Structure Alignment
+
+Method: jFATCAT-flexible (fatcat-flexible)
+
+Input order: openfold.pdb chain A; omegafold.pdb chain A
+
+POST https://alignment.rcsb.org/api/v1/structures/submit
+
+Ticket: f6dd4007-467c-4cec-9765-fe4b2270aa4c
+
+Submission response headers:
+
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+content-type: text/plain;charset=UTF-8
+content-length: 36
+date: Mon, 07 Dec 2026 05:25:17 GMT
+strict-transport-security: max-age=16000000; includeSubDomains; preload;
+alt-svc: h3=":443";ma=60;
+connection: close
+
+
+
+First status response:
+
+{"info":{"uuid":"f6dd4007-467c-4cec-9765-fe4b2270aa4c","status":"RUNNING"}}
+
+Final status: COMPLETE; full unmodified response is saved in results.json.
